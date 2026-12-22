@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-12T10:02:47.664Z",
+  "target": {
+    "slug": "foodie-kitchen",
+    "id": "c35e34f7-1416-4fe8-8f43-6ceea55612d1",
+    "name": "Foodie Kitchen"
+  },
+  "dryRun": false,
+  "stats": {
+    "categories": {
+      "created": 0,
+      "skipped": 20
+    },
+    "products": {
+      "created": 0,
+      "skipped": 179
+    },
+    "combos": {
+      "created": 0,
+      "skipped": 8
+    },
+    "collections": {
+      "created": 0,
+      "skipped": 12
+    },
+    "options": 0,
+    "extras": 0,
+    "variants": 0,
+    "conflicts": []
+  }
+}

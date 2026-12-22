@@ -1,0 +1,31 @@
+{
+  "name": "Foodie Pro – Restaurant Ordering",
+  "short_name": "Foodie Pro",
+  "description": "Premium restaurant ordering, loyalty rewards and live order tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b0d",
+  "theme_color": "#f97316",
+  "categories": ["food", "shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Menu", "url": "/menu" },
+    { "name": "My Orders", "url": "/account/orders" },
+    { "name": "Loyalty", "url": "/account/loyalty" }
+  ]
+}

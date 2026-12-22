@@ -1,0 +1,1194 @@
+{
+  "generatedAt": "2026-12-12T09:58:58.872Z",
+  "products": {
+    "Classic Beef Burger": {
+      "name": "Classic Beef Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1568901346375-23c9450c58cd"
+    },
+    "Double Cheese Burger": {
+      "name": "Double Cheese Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1550547660-d9450f859349"
+    },
+    "Chicken Burger": {
+      "name": "Chicken Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1606755962773-d324e0a13086"
+    },
+    "Crispy Chicken Burger": {
+      "name": "Crispy Chicken Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1606755962773-d324e0a13086"
+    },
+    "BBQ Beef Burger": {
+      "name": "BBQ Beef Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553979459-d2229ba7433b"
+    },
+    "Bacon Burger": {
+      "name": "Bacon Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1572802419224-296b0aeee0d9"
+    },
+    "Mushroom Swiss Burger": {
+      "name": "Mushroom Swiss Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1571091718767-18b5b1457add"
+    },
+    "Spicy Zinger Burger": {
+      "name": "Spicy Zinger Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1512152272829-e3139592d56f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512152272829-e3139592d56f"
+    },
+    "Hawaiian Burger": {
+      "name": "Hawaiian Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1550317138-10000687a72b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1550317138-10000687a72b"
+    },
+    "Veggie Burger": {
+      "name": "Veggie Burger",
+      "imageUrl": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1520072959219-c595dc870360"
+    },
+    "Margherita Pizza": {
+      "name": "Margherita Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1574071318508-1cdbab80d002"
+    },
+    "Pepperoni Pizza": {
+      "name": "Pepperoni Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1628840042765-356cda07504e"
+    },
+    "BBQ Chicken Pizza": {
+      "name": "BBQ Chicken Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1565299624946-b28f40a0ae38"
+    },
+    "Hawaiian Pizza": {
+      "name": "Hawaiian Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1561069934-eee225952461?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1561069934-eee225952461"
+    },
+    "Meat Lovers Pizza": {
+      "name": "Meat Lovers Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1594007654729-407eedc4be65"
+    },
+    "Vegetarian Pizza": {
+      "name": "Vegetarian Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1511689660979-10d2b1aada49?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1511689660979-10d2b1aada49"
+    },
+    "Peri-Peri Chicken Pizza": {
+      "name": "Peri-Peri Chicken Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1595854341625-f33ee10dbf94"
+    },
+    "Four Cheese Pizza": {
+      "name": "Four Cheese Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1548369937-47519962c11a?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1548369937-47519962c11a"
+    },
+    "Mexican Pizza": {
+      "name": "Mexican Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1613564834361-9436948817d1?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1613564834361-9436948817d1"
+    },
+    "Seafood Pizza": {
+      "name": "Seafood Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1571407970349-bc81e7e96d47"
+    },
+    "Nyama Choma": {
+      "name": "Nyama Choma",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544025162-d76694265947"
+    },
+    "Ugali and Sukuma Wiki": {
+      "name": "Ugali and Sukuma Wiki",
+      "imageUrl": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1604329760661-e71dc83f8f26"
+    },
+    "Ugali and Beef Stew": {
+      "name": "Ugali and Beef Stew",
+      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1534939561126-855b8675edd7"
+    },
+    "Pilau": {
+      "name": "Pilau",
+      "imageUrl": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1596797038530-2c107229654b"
+    },
+    "Chicken Pilau": {
+      "name": "Chicken Pilau",
+      "imageUrl": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1596797038530-2c107229654b"
+    },
+    "Beef Wet Fry": {
+      "name": "Beef Wet Fry",
+      "imageUrl": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603360946369-dc9bb6258143"
+    },
+    "Matoke": {
+      "name": "Matoke",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512058564366-18510be2db19"
+    },
+    "Githeri": {
+      "name": "Githeri",
+      "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1546833999-b9f581a1996d"
+    },
+    "Mukimo": {
+      "name": "Mukimo",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585937421612-70a008356fbe"
+    },
+    "Chapati and Beans": {
+      "name": "Chapati and Beans",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585937421612-70a008356fbe"
+    },
+    "Rice and Beef Stew": {
+      "name": "Rice and Beef Stew",
+      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1534939561126-855b8675edd7"
+    },
+    "Traditional Chicken Stew": {
+      "name": "Traditional Chicken Stew",
+      "imageUrl": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1604908176997-125f25cc6f3d"
+    },
+    "Fried Chicken": {
+      "name": "Fried Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626082927389-6cd097cdc6ec"
+    },
+    "Grilled Chicken": {
+      "name": "Grilled Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1532550907401-a500c9a57435"
+    },
+    "Peri-Peri Chicken": {
+      "name": "Peri-Peri Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1598515214211-89d3c73ae83b"
+    },
+    "Chicken Wings": {
+      "name": "Chicken Wings",
+      "imageUrl": "https://images.unsplash.com/photo-1608039755401-742074f0548d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1608039755401-742074f0548d"
+    },
+    "Chicken Nuggets": {
+      "name": "Chicken Nuggets",
+      "imageUrl": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1562967916-eb82221dfb92"
+    },
+    "Chicken Strips": {
+      "name": "Chicken Strips",
+      "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1569058242253-92a9c755a0ec"
+    },
+    "BBQ Chicken": {
+      "name": "BBQ Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1532550907401-a500c9a57435"
+    },
+    "Crispy Chicken": {
+      "name": "Crispy Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1567620832903-9fc6debc209f"
+    },
+    "Chicken Drumsticks": {
+      "name": "Chicken Drumsticks",
+      "imageUrl": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1587593810167-a84920ea0781"
+    },
+    "Whole Roast Chicken": {
+      "name": "Whole Roast Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1598103442097-8b74394b95c6"
+    },
+    "Nigerian Jollof Rice": {
+      "name": "Nigerian Jollof Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603133872878-684f208fb84b"
+    },
+    "Nigerian Fried Rice": {
+      "name": "Nigerian Fried Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603133872878-684f208fb84b"
+    },
+    "Ghanaian Waakye": {
+      "name": "Ghanaian Waakye",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512058564366-18510be2db19"
+    },
+    "Tanzanian Chips Mayai": {
+      "name": "Tanzanian Chips Mayai",
+      "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1630384060421-cb20d0e0649d"
+    },
+    "Ugandan Rolex": {
+      "name": "Ugandan Rolex",
+      "imageUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1600891964092-4316c288032e"
+    },
+    "South African Bunny Chow": {
+      "name": "South African Bunny Chow",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585937421612-70a008356fbe"
+    },
+    "Ethiopian Injera": {
+      "name": "Ethiopian Injera",
+      "imageUrl": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1604329760661-e71dc83f8f26"
+    },
+    "Swahili Coconut Rice": {
+      "name": "Swahili Coconut Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1516684732162-798a0062be99"
+    },
+    "Swahili Chicken Biryani": {
+      "name": "Swahili Chicken Biryani",
+      "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1516684732162-798a0062be99"
+    },
+    "Chicken Fried Rice": {
+      "name": "Chicken Fried Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603133872878-684f208fb84b"
+    },
+    "Beef Fried Rice": {
+      "name": "Beef Fried Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603133872878-684f208fb84b"
+    },
+    "Vegetable Fried Rice": {
+      "name": "Vegetable Fried Rice",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512058564366-18510be2db19"
+    },
+    "Chicken Chow Mein": {
+      "name": "Chicken Chow Mein",
+      "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585032226651-759b368d7246"
+    },
+    "Beef Noodles": {
+      "name": "Beef Noodles",
+      "imageUrl": "https://images.unsplash.com/photo-1552611052-33e04de081de?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1552611052-33e04de081de"
+    },
+    "Sweet and Sour Chicken": {
+      "name": "Sweet and Sour Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1525755662778-989d0524087e"
+    },
+    "Chicken Manchurian": {
+      "name": "Chicken Manchurian",
+      "imageUrl": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1617093727343-374698b1b08d"
+    },
+    "Spring Rolls": {
+      "name": "Spring Rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544025162-d76694265947"
+    },
+    "Chicken Dumplings": {
+      "name": "Chicken Dumplings",
+      "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1563245372-f21724e3856d"
+    },
+    "Chicken Biryani": {
+      "name": "Chicken Biryani",
+      "imageUrl": "https://images.unsplash.com/photo-1642821373181-696a54913e93?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1642821373181-696a54913e93"
+    },
+    "Vegetable Biryani": {
+      "name": "Vegetable Biryani",
+      "imageUrl": "https://images.unsplash.com/photo-1642821373181-696a54913e93?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1642821373181-696a54913e93"
+    },
+    "Butter Chicken": {
+      "name": "Butter Chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603894584373-5ac82b2ae398"
+    },
+    "Chicken Tikka Masala": {
+      "name": "Chicken Tikka Masala",
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1565557623262-b51c2513a641"
+    },
+    "Beef Curry": {
+      "name": "Beef Curry",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585937421612-70a008356fbe"
+    },
+    "Chicken Curry": {
+      "name": "Chicken Curry",
+      "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1603894584373-5ac82b2ae398"
+    },
+    "Garlic Naan": {
+      "name": "Garlic Naan",
+      "imageUrl": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1610057099443-fde8c4d50f91"
+    },
+    "Butter Naan": {
+      "name": "Butter Naan",
+      "imageUrl": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1610057099443-fde8c4d50f91"
+    },
+    "Samosas": {
+      "name": "Samosas",
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1601050690597-df0568f70950"
+    },
+    "Paneer Masala": {
+      "name": "Paneer Masala",
+      "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1631452180519-c014fe946bc7"
+    },
+    "French Fries": {
+      "name": "French Fries",
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1573080496219-bb080dd4f877"
+    },
+    "Masala Chips": {
+      "name": "Masala Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1573080496219-bb080dd4f877"
+    },
+    "Peri-Peri Chips": {
+      "name": "Peri-Peri Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1630384060421-cb20d0e0649d"
+    },
+    "Loaded Fries": {
+      "name": "Loaded Fries",
+      "imageUrl": "https://images.unsplash.com/photo-1585109649139-366815a0d713?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585109649139-366815a0d713"
+    },
+    "Hot Dogs": {
+      "name": "Hot Dogs",
+      "imageUrl": "https://images.unsplash.com/photo-1612392062631-94dd858cba88?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1612392062631-94dd858cba88"
+    },
+    "Sausages": {
+      "name": "Sausages",
+      "imageUrl": "https://images.unsplash.com/photo-1585325701956-60dd9c8553bc?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585325701956-60dd9c8553bc"
+    },
+    "Fish Fingers": {
+      "name": "Fish Fingers",
+      "imageUrl": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1580476262798-bddd9f4b7369"
+    },
+    "Fried Fish": {
+      "name": "Fried Fish",
+      "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1519708227418-c8fd9a32b7a2"
+    },
+    "Grilled Tilapia": {
+      "name": "Grilled Tilapia",
+      "imageUrl": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544943910-4c1dc44aab44"
+    },
+    "Fish and Chips": {
+      "name": "Fish and Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1579208575657-c595a05383b7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1579208575657-c595a05383b7"
+    },
+    "Prawn Curry": {
+      "name": "Prawn Curry",
+      "imageUrl": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1625944525533-473f1a3d54e7"
+    },
+    "Garlic Butter Prawns": {
+      "name": "Garlic Butter Prawns",
+      "imageUrl": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1565680018434-b513d5e5fd47"
+    },
+    "Seafood Platter": {
+      "name": "Seafood Platter",
+      "imageUrl": "https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1615141982883-c7ad0e69fd62"
+    },
+    "Grilled Salmon": {
+      "name": "Grilled Salmon",
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1467003909585-2f8a72700288"
+    },
+    "Chicken Alfredo": {
+      "name": "Chicken Alfredo",
+      "imageUrl": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1645112411341-6c4fd023714a"
+    },
+    "Spaghetti Bolognese": {
+      "name": "Spaghetti Bolognese",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1621996346565-e3dbc646d9a9"
+    },
+    "Macaroni and Cheese": {
+      "name": "Macaroni and Cheese",
+      "imageUrl": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1543339494-b4cd4f7ba686"
+    },
+    "Creamy Mushroom Pasta": {
+      "name": "Creamy Mushroom Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1473093295043-cdd812d0e601"
+    },
+    "Seafood Pasta": {
+      "name": "Seafood Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1563379926898-05f4575a45d8"
+    },
+    "Chicken Pesto Pasta": {
+      "name": "Chicken Pesto Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1473093295043-cdd812d0e601"
+    },
+    "Spaghetti Carbonara": {
+      "name": "Spaghetti Carbonara",
+      "imageUrl": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1612874742237-6526221588e3"
+    },
+    "Vegetable Pasta": {
+      "name": "Vegetable Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1621996346565-e3dbc646d9a9"
+    },
+    "Full English Breakfast": {
+      "name": "Full English Breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1533089860892-a7c6f0a88666"
+    },
+    "Pancakes": {
+      "name": "Pancakes",
+      "imageUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1567620905732-2d1ec7ab7445"
+    },
+    "French Toast": {
+      "name": "French Toast",
+      "imageUrl": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1484723091739-30a097e8f929"
+    },
+    "Scrambled Eggs": {
+      "name": "Scrambled Eggs",
+      "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1525351484163-7529414344d8"
+    },
+    "Fried Eggs and Sausages": {
+      "name": "Fried Eggs and Sausages",
+      "imageUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1533089860892-a7c6f0a88666"
+    },
+    "Spanish Omelette": {
+      "name": "Spanish Omelette",
+      "imageUrl": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1510693206972-df098062cb71"
+    },
+    "Breakfast Sandwich": {
+      "name": "Breakfast Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553909489-cd47e0907980"
+    },
+    "Mandazi and Tea": {
+      "name": "Mandazi and Tea",
+      "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544787219-7f47ccb76574"
+    },
+    "Sausage and Toast": {
+      "name": "Sausage and Toast",
+      "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1525351484163-7529414344d8"
+    },
+    "Chicken Sandwich": {
+      "name": "Chicken Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1528735602780-2552fd46c7af"
+    },
+    "Beef Sandwich": {
+      "name": "Beef Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553909489-cd47e0907980"
+    },
+    "Club Sandwich": {
+      "name": "Club Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1528735602780-2552fd46c7af"
+    },
+    "Tuna Sandwich": {
+      "name": "Tuna Sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553909489-cd47e0907980"
+    },
+    "Chicken Shawarma": {
+      "name": "Chicken Shawarma",
+      "imageUrl": "https://images.unsplash.com/photo-1561651823-34feb02250e4?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1561651823-34feb02250e4"
+    },
+    "Beef Shawarma": {
+      "name": "Beef Shawarma",
+      "imageUrl": "https://images.unsplash.com/photo-1561651823-34feb02250e4?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1561651823-34feb02250e4"
+    },
+    "Chicken Wrap": {
+      "name": "Chicken Wrap",
+      "imageUrl": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626700051175-6818013e1d4f"
+    },
+    "Beef Wrap": {
+      "name": "Beef Wrap",
+      "imageUrl": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626700051175-6818013e1d4f"
+    },
+    "Vegetable Wrap": {
+      "name": "Vegetable Wrap",
+      "imageUrl": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626700051175-6818013e1d4f"
+    },
+    "Chocolate Cake": {
+      "name": "Chocolate Cake",
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1578985545062-69928b1d9587"
+    },
+    "Black Forest Cake": {
+      "name": "Black Forest Cake",
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1606313564200-e75d5e30476c"
+    },
+    "Red Velvet Cake": {
+      "name": "Red Velvet Cake",
+      "imageUrl": "https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1586985289688-ca3cf47d3e6e"
+    },
+    "Cheesecake": {
+      "name": "Cheesecake",
+      "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1533134242443-d4fd215305ad"
+    },
+    "Brownies": {
+      "name": "Brownies",
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1606313564200-e75d5e30476c"
+    },
+    "Chocolate Lava Cake": {
+      "name": "Chocolate Lava Cake",
+      "imageUrl": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1624353365286-3f8d62daad51"
+    },
+    "Vanilla Ice Cream": {
+      "name": "Vanilla Ice Cream",
+      "imageUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1563805042-7684c019e1cb"
+    },
+    "Strawberry Ice Cream": {
+      "name": "Strawberry Ice Cream",
+      "imageUrl": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1497034825429-c343d7c6a68f"
+    },
+    "Tiramisu": {
+      "name": "Tiramisu",
+      "imageUrl": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1571877227200-a0d98ea607e9"
+    },
+    "Fruit Salad": {
+      "name": "Fruit Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1490474418585-ba9bad8fd0ea"
+    },
+    "Coca-Cola": {
+      "name": "Coca-Cola",
+      "imageUrl": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1554866585-cd94860890b7"
+    },
+    "Fanta": {
+      "name": "Fanta",
+      "imageUrl": "https://images.unsplash.com/photo-1624517452488-04869289c4ca?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1624517452488-04869289c4ca"
+    },
+    "Sprite": {
+      "name": "Sprite",
+      "imageUrl": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1625772299848-391b6a87d7b3"
+    },
+    "Pepsi": {
+      "name": "Pepsi",
+      "imageUrl": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1629203851122-3726ecdf080e"
+    },
+    "Fresh Orange Juice": {
+      "name": "Fresh Orange Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1600271886742-f049cd451bba"
+    },
+    "Mango Juice": {
+      "name": "Mango Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1546173159-315724a31696?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1546173159-315724a31696"
+    },
+    "Passion Juice": {
+      "name": "Passion Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1613478223719-2ab802602423"
+    },
+    "Pineapple Juice": {
+      "name": "Pineapple Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1589733955941-5eeaf752f6dd"
+    },
+    "Watermelon Juice": {
+      "name": "Watermelon Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1587049352846-4a222e784d38"
+    },
+    "Mineral Water": {
+      "name": "Mineral Water",
+      "imageUrl": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1523362628745-0c100150b504"
+    },
+    "Vanilla Milkshake": {
+      "name": "Vanilla Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1572490122747-3968b75cc699"
+    },
+    "Chocolate Milkshake": {
+      "name": "Chocolate Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1541658016709-82535e94bc69"
+    },
+    "Strawberry Milkshake": {
+      "name": "Strawberry Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1587563871167-1ee9c731aefb"
+    },
+    "Oreo Milkshake": {
+      "name": "Oreo Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1568901839119-631418a3910d?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1568901839119-631418a3910d"
+    },
+    "Mango Milkshake": {
+      "name": "Mango Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553530666-ba11a7da3888"
+    },
+    "Banana Milkshake": {
+      "name": "Banana Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1553787499-6f9133860278?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553787499-6f9133860278"
+    },
+    "Caramel Milkshake": {
+      "name": "Caramel Milkshake",
+      "imageUrl": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1541658016709-82535e94bc69"
+    },
+    "Mango Smoothie": {
+      "name": "Mango Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1505252585461-04db1eb84625"
+    },
+    "Strawberry Smoothie": {
+      "name": "Strawberry Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1502741224143-90386d7f8c82?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1502741224143-90386d7f8c82"
+    },
+    "Avocado Smoothie": {
+      "name": "Avocado Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1623065422902-30a2d299bbe4"
+    },
+    "Banana Smoothie": {
+      "name": "Banana Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1638176066666-ffb2f013c7dd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1638176066666-ffb2f013c7dd"
+    },
+    "Tropical Smoothie": {
+      "name": "Tropical Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1546173159-315724a31696?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1546173159-315724a31696"
+    },
+    "Mixed Berry Smoothie": {
+      "name": "Mixed Berry Smoothie",
+      "imageUrl": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1553530666-ba11a7da3888"
+    },
+    "Cappuccino": {
+      "name": "Cappuccino",
+      "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1509042239860-f550ce710b93"
+    },
+    "Espresso": {
+      "name": "Espresso",
+      "imageUrl": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1510707577719-ae7c14805e3a"
+    },
+    "Latte": {
+      "name": "Latte",
+      "imageUrl": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1570968915860-54d5c301fa9f"
+    },
+    "Americano": {
+      "name": "Americano",
+      "imageUrl": "https://images.unsplash.com/photo-1497636577773-f1231844b336?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1497636577773-f1231844b336"
+    },
+    "Mocha": {
+      "name": "Mocha",
+      "imageUrl": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1578314675249-a6910f80cc4e"
+    },
+    "Kenyan Tea": {
+      "name": "Kenyan Tea",
+      "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544787219-7f47ccb76574"
+    },
+    "Masala Tea": {
+      "name": "Masala Tea",
+      "imageUrl": "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1597318181409-cf64d0b5d8a2"
+    },
+    "Ginger Tea": {
+      "name": "Ginger Tea",
+      "imageUrl": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1571934811356-5cc061b6821f"
+    },
+    "Hot Chocolate": {
+      "name": "Hot Chocolate",
+      "imageUrl": "https://images.unsplash.com/photo-1517578239113-b03992dcdd25?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1517578239113-b03992dcdd25"
+    },
+    "Caesar Salad": {
+      "name": "Caesar Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512621776951-a57141f2eefd"
+    },
+    "Greek Salad": {
+      "name": "Greek Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1540420773420-3366772f4999"
+    },
+    "Grilled Chicken Salad": {
+      "name": "Grilled Chicken Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1546069901-ba9599a7e63c"
+    },
+    "Avocado Salad": {
+      "name": "Avocado Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1505253716362-afaea1d3d1af"
+    },
+    "Vegetable Salad": {
+      "name": "Vegetable Salad",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512621776951-a57141f2eefd"
+    },
+    "Grilled Fish": {
+      "name": "Grilled Fish",
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1467003909585-2f8a72700288"
+    },
+    "Quinoa Bowl": {
+      "name": "Quinoa Bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1546069901-ba9599a7e63c"
+    },
+    "Healthy Chicken Bowl": {
+      "name": "Healthy Chicken Bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1512058564366-18510be2db19"
+    },
+    "Family Chicken Bucket": {
+      "name": "Family Chicken Bucket",
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626082927389-6cd097cdc6ec"
+    },
+    "Family Burger Combo": {
+      "name": "Family Burger Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1568901346375-23c9450c58cd"
+    },
+    "Family Pizza Deal": {
+      "name": "Family Pizza Deal",
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1513104890138-7c749659a591"
+    },
+    "Family Biryani Platter": {
+      "name": "Family Biryani Platter",
+      "imageUrl": "https://images.unsplash.com/photo-1642821373181-696a54913e93?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1642821373181-696a54913e93"
+    },
+    "Mixed Grill Platter": {
+      "name": "Mixed Grill Platter",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1544025162-d76694265947"
+    },
+    "Family Fish Platter": {
+      "name": "Family Fish Platter",
+      "imageUrl": "https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1615141982883-c7ad0e69fd62"
+    },
+    "Family BBQ Platter": {
+      "name": "Family BBQ Platter",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1555939594-58d7cb561ad1"
+    },
+    "Mini Cheeseburger": {
+      "name": "Mini Cheeseburger",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1568901346375-23c9450c58cd"
+    },
+    "Mini Pizza": {
+      "name": "Mini Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1513104890138-7c749659a591"
+    },
+    "Kids' Chicken and Chips": {
+      "name": "Kids' Chicken and Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1562967916-eb82221dfb92"
+    },
+    "Mini Pancakes": {
+      "name": "Mini Pancakes",
+      "imageUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1567620905732-2d1ec7ab7445"
+    },
+    "Kids' Pasta": {
+      "name": "Kids' Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1621996346565-e3dbc646d9a9"
+    },
+    "Small Sausages and Chips": {
+      "name": "Small Sausages and Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1585325701956-60dd9c8553bc?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1585325701956-60dd9c8553bc"
+    },
+    "Classic Combo": {
+      "name": "Classic Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1550547660-d9450f859349"
+    },
+    "Chicken Combo": {
+      "name": "Chicken Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1562967916-eb82221dfb92"
+    },
+    "Pizza Combo": {
+      "name": "Pizza Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1513104890138-7c749659a591"
+    },
+    "Family Combo": {
+      "name": "Family Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1606755962773-d324e0a13086"
+    },
+    "Breakfast Combo": {
+      "name": "Breakfast Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1533089860892-a7c6f0a88666"
+    },
+    "Kenyan Combo": {
+      "name": "Kenyan Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1604329760661-e71dc83f8f26"
+    },
+    "BBQ Combo": {
+      "name": "BBQ Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1626082927389-6cd097cdc6ec"
+    },
+    "Kids Combo": {
+      "name": "Kids Combo",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact",
+      "photoId": "photo-1568901346375-23c9450c58cd"
+    }
+  },
+  "categories": {
+    "Burgers": {
+      "name": "Burgers",
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Pizza": {
+      "name": "Pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Kenyan Traditional Foods": {
+      "name": "Kenyan Traditional Foods",
+      "imageUrl": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Chicken Dishes": {
+      "name": "Chicken Dishes",
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "African Cuisine": {
+      "name": "African Cuisine",
+      "imageUrl": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Chinese Cuisine": {
+      "name": "Chinese Cuisine",
+      "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Indian Cuisine": {
+      "name": "Indian Cuisine",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Fast Food": {
+      "name": "Fast Food",
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Seafood": {
+      "name": "Seafood",
+      "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Pasta": {
+      "name": "Pasta",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Breakfast": {
+      "name": "Breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Sandwiches and Wraps": {
+      "name": "Sandwiches and Wraps",
+      "imageUrl": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Desserts": {
+      "name": "Desserts",
+      "imageUrl": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Drinks": {
+      "name": "Drinks",
+      "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Milkshakes": {
+      "name": "Milkshakes",
+      "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Smoothies": {
+      "name": "Smoothies",
+      "imageUrl": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Coffee and Tea": {
+      "name": "Coffee and Tea",
+      "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Healthy Food": {
+      "name": "Healthy Food",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Family Meals": {
+      "name": "Family Meals",
+      "imageUrl": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    },
+    "Kids' Menu": {
+      "name": "Kids' Menu",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&h=600&fit=crop&q=80&auto=format",
+      "source": "exact"
+    }
+  },
+  "report": []
+}
